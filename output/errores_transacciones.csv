@@ -1,0 +1,4 @@
+etapa;id_transaccion;registro;motivo
+READ;SIN_ID;5,2024/01/04,800,credito       ;Parsing error at line: 6 in resource=[class path resource [data/transacciones.csv]], input=[5,2024/01/04,800,credito       ]
+PROCESS;4;fecha=2024-01-03, monto=null, tipo=debito;Monto faltante
+PROCESS;10;fecha=2024-01-08, monto=1000, tipo=invalid;Tipo de transaccion no valido: invalid

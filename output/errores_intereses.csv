@@ -1,0 +1,3 @@
+etapa;cuenta_id;registro;motivo
+PROCESS;104;nombre=Alice Brown, saldo=null, edad=45, tipo=ahorro;Saldo faltante
+PROCESS;103;nombre=Bob Johnson, saldo=12000, edad=null, tipo=-1;Edad faltante
